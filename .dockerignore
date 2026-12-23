@@ -1,0 +1,7 @@
+# Ignore everything except pairing site files
+*
+!server.js
+!public/**
+!package.json
+!Dockerfile
+!.dockerignore

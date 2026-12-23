@@ -1,5 +1,5 @@
 # Use Node 20 for better-sqlite3 compatibility
-ARG CACHEBUST=5
+ARG CACHEBUST=6
 FROM node:20.18.0-alpine AS builder
 
 WORKDIR /app
