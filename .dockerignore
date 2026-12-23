@@ -1,7 +1,35 @@
-# Ignore everything except pairing site files
+# Ignore everything
 *
+
+# Only allow pairing site files
 !server.js
 !public/**
 !package.json
 !Dockerfile
 !.dockerignore
+
+# Explicitly exclude bot files
+commands/
+scripts/
+lib/
+data/
+assets/
+media/
+session/
+src/
+index.js
+server-wrapper.js
+render.yaml
+railway.json
+Procfile
+app.json
+cx-platform.json
+heroku.yml
+*.log
+*.md
+LICENSE
+README.md
+update_bots.py
+add_token.py
+bots.json
+package-lock.json
